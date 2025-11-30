@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Trip Planner India</h1>
+    <p>Explore top tourist destinations</p>
+</header>
+
+<div class="search-container">
+    <input type="text" id="placeInput" placeholder="Search a place in India...">
+    <button onclick="searchPlace()">Search</button>
+</div>
+
+<div id="map"></div>
+
+<footer>
+    <p>© 2025 Trip Planner India</p>
+</footer>
+
+<script src="script.js"></script>
+<script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places&callback=initMap">
+</script>
+
+</body>
+</html>
